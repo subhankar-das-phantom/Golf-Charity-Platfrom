@@ -99,6 +99,10 @@ node seed.js
 - **Admin:** `admin@golfcharity.com` / `admin123`
 - **User:** `user@golfcharity.com` / `sub123`
 
+> [!NOTE]
+> **Understanding the Prize Pool Numbers:**
+> Upon seeding, the Prize Pool will appear low (e.g., ₹2.56). This is because the platform dynamically calculates the pool based on **10% of active monthly subscription revenue**. With only 2 seeded subscribers (one at ₹9.99/mo and one at ₹99.99/yr), the 10% contribution + the seeded ₹0.73 jackpot rollover equals exactly ₹2.56. In a production environment with thousands of players, this pool scales automatically into the thousands.
+
 ### 5. Running the App
 ```bash
 # Start backend (from /server)

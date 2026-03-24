@@ -235,17 +235,17 @@ export default function Landing() {
             titleComponent={
               <>
                 <h1 className="text-4xl font-semibold text-[#f8fafc]">
-                  Unleash the power of <br />
+                  Redefining the <br />
                   <span className="text-4xl md:text-[6rem] font-bold mt-1 leading-none text-transparent bg-clip-text bg-gradient-to-r from-[#16a34a] to-[#22c55e]">
-                    Scroll Animations
+                    Game of Giving
                   </span>
                 </h1>
               </>
             }
           >
             <img
-              src="https://ui.aceternity.com/_next/image?url=%2Flinear.webp&w=3840&q=75"
-              alt="hero"
+              src="/dashboard-mockup.png"
+              alt="Platform Impact Preview"
               className="mx-auto rounded-2xl object-cover h-full w-full object-left-top"
               draggable={false}
             />

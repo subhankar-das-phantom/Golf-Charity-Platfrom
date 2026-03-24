@@ -3,6 +3,6 @@ const router = express.Router();
 const { getCurrentPool } = require('../controllers/prizeController');
 const verifyToken = require('../middleware/auth');
 
-router.get('/pool', verifyToken, getCurrentPool);
+router.get('/pool', getCurrentPool);
 
 module.exports = router;
